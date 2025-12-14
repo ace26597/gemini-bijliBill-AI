@@ -1,0 +1,7 @@
+{
+  "name": "BillExtract AI",
+  "description": "Extract data from Indian electricity bills and pinpoint location using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
